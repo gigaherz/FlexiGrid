@@ -1,3 +1,14 @@
 {
-	"name": "Gigaherz.Flexigrid"
+    "name": "Gigaherz.FlexiGrid",
+    "rootNamespace": "Gigaherz.FlexiGrid",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
