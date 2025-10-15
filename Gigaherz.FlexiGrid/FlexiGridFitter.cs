@@ -1,6 +1,4 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using static Gigaherz.FlexiGrid.FlexiGridLayoutGroup;
 
@@ -11,8 +9,8 @@ namespace Gigaherz.FlexiGrid
     {
         public string areaName;
 
-        public FlexiGridLayoutGroup.Area m_Area;
-        public FlexiGridLayoutGroup.Area area
+        public Area m_Area;
+        public Area area
         {
             get => m_Area;
             set => SetProperty1(ref m_Area, value);

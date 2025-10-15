@@ -84,9 +84,12 @@ namespace Gigaherz.FlexiGrid
                 }
             }
 
-            foreach (var area in areas)
+            if (areas != null)
             {
-                m_AreasByName[area.name] = area;
+                foreach (var area in areas)
+                {
+                    m_AreasByName[area.name] = area;
+                }
             }
 
             for (int i = 0; i < m_Columns.Length; i++)
